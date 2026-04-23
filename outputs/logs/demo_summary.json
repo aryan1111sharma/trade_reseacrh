@@ -1,0 +1,12 @@
+{
+  "symbol": "STOUSDT",
+  "analysis_period": "2026-02-22 to 2026-04-23",
+  "total_candles": 5782,
+  "operator_candles": 671,
+  "stealth_candles": 19,
+  "operator_rate": "11.6%",
+  "top_power_zone": "15:00",
+  "top_dead_zone": "03:00",
+  "features_generated": 58,
+  "system_status": "OPERATIONAL"
+}
